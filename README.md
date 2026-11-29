@@ -1,12 +1,12 @@
 # Read a purchase-order PDF into a structured record
 
-[Noca Workers (Prompt to Worker)](https://noca.ai/prompt-to-worker/) are digital workers built from a description. This demo is an agent that reads a purchase-order PDF and returns a structured record. The same job is what an [AI Digital Employee](https://noca.ai/digital-employee/) does with a document.
+[Noca Workers (Prompt to Worker)](https://noca.ai/prompt-to-worker/) are digital workers built from a description. This demo is that prompt and the [live agent](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a) Noca built from it. The same job is what an [AI Digital Employee](https://noca.ai/digital-employee/) does with a document.
 
 ## What the demo does
 
 Give the agent `demo/sample-data/purchase-order.pdf`. It should extract the vendor, PO number, date, line items, and total, show that record, and let the visitor download it as JSON.
 
-The PDF is fictional: Harbor Analytics GmbH, PO-2026-0142, two line items, total 26800. There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+The PDF is fictional: Harbor Analytics GmbH, PO-2026-0142, two line items, total 26800. Open the live agent at https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a.
 
 ## Flow
 
@@ -19,9 +19,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and attach `demo/sample-data/purchase-order.pdf`.
-3. Publish the agent, run it on that PDF, and download the JSON record.
+1. Open the live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a
+2. Run it on `demo/sample-data/purchase-order.pdf` and download the JSON record.
+3. To rebuild it, paste the prompt below into Noca and attach that PDF.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=ai-agent-builder-demo).
 
 ## The exact prompt
@@ -32,13 +32,13 @@ Create a public agent that reads the attached purchase-order PDF. Extract the ve
 
 ## How it works
 
-The sample PDF is the input. Noca reads it and returns the fields. This repository does not parse the PDF itself. When you publish the view URL, that link becomes the live demo.
+The sample PDF is the input. Noca reads it and returns the fields. This repository does not parse the PDF itself. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the agent is published in Noca. Until then, the prompt in demo/prompt.md and the sample PDF are the demo.
+Open the live agent linked in this repo. It is the Noca worker built from the prompt. This repository does not parse the PDF itself.
 
 ### What file does the agent read?
 

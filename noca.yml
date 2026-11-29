@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/ai-agent-builder-demo/
 one_liner: A prompt builds an agent that reads a fictional purchase-order PDF and returns the vendor, PO number, line items, and total as a downloadable record.
 product: Noca Workers (Prompt to Worker)
 product_url: https://noca.ai/prompt-to-worker/
-demo_url:
+demo_url: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-agent-builder-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-agent-builder-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-power-automate/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the agent is published in Noca. Until then, the prompt in demo/prompt.md and the sample PDF are the demo.
+    a: Open the live agent linked in this repo. It is the Noca worker built from the prompt. This repository does not parse the PDF itself.
   - q: What file does the agent read?
     a: demo/sample-data/purchase-order.pdf. It is a fictional PO for Harbor Analytics GmbH, number PO-2026-0142, with two line items and a total of 26800.
   - q: What should the structured record contain?
