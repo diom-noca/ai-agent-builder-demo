@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read a purchase-order PDF into a structured record</title>
+  <link rel="canonical" href="https://diom-noca.github.io/ai-agent-builder-demo/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Read a purchase-order PDF into a structured record",
+      "codeRepository": "https://github.com/diom-noca/ai-agent-builder-demo",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://noca.ai/#organization"
+      },
+      "targetProduct": {
+        "@id": "https://noca.ai/#software"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is the live demo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A public view URL is added here after the agent is published in Noca. Until then, the prompt in demo/prompt.md and the sample PDF are the demo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What file does the agent read?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "demo/sample-data/purchase-order.pdf. It is a fictional PO for Harbor Analytics GmbH, number PO-2026-0142, with two line items and a total of 26800."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should the structured record contain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vendor, PO number, date, each line item with quantity and amount, and the total. The visitor should be able to download that record as JSON."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run this from Claude or ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, through the Noca MCP Server, using the Builder tools. Give the assistant the sample PDF. Do not paste a workspace URL into this repo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is there no extraction script in this repo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A local PDF parser would not show a Noca worker. The published agent is the demo. The PDF is only the input file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from the document generation demo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Document generation fills a template and writes a PDF. This demo reads a PDF and returns a structured record."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Read a purchase-order PDF into a structured record",
+      "url": "https://diom-noca.github.io/ai-agent-builder-demo/",
+      "relatedLink": [
+        "https://noca.ai/prompt-to-worker/",
+        "https://noca.ai/digital-employee/",
+        "https://noca.ai/document-generation/",
+        "https://noca.ai/mcp/",
+        "https://noca.ai/solutions/invoice-automation/",
+        "https://noca.ai/customers/vhive/",
+        "https://noca.ai/compare/noca-vs-power-automate/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Noca",
+          "item": "https://noca.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Noca Workers (Prompt to Worker)",
+          "item": "https://noca.ai/prompt-to-worker/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Read a purchase-order PDF into a structured record",
+          "item": "https://diom-noca.github.io/ai-agent-builder-demo/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { font: 16px/1.5 Georgia, serif; margin: 0; color: #1b1b1b; background: #f7f5f1; }
+    main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-family: Helvetica, Arial, sans-serif; line-height: 1.2; }
+    h2 { font-family: Helvetica, Arial, sans-serif; font-size: 1.05rem; margin-top: 1.6rem; }
+    a { color: #1a4f8b; }
+    .button { display: inline-block; background: #1a4f8b; color: white; text-decoration: none; padding: 0.45rem 0.8rem; border-radius: 4px; margin-right: 0.8rem; }
+    .eyebrow { letter-spacing: 0.08em; text-transform: uppercase; font: 12px Helvetica, Arial, sans-serif; color: #666; }
+  </style>
+</head>
+<body>
+<main><h1>FAQ</h1>
+<h2>Where is the live demo?</h2>
+<p>A public view URL is added here after the agent is published in Noca. Until then, the prompt in demo/prompt.md and the sample PDF are the demo.</p>
+<h2>What file does the agent read?</h2>
+<p>demo/sample-data/purchase-order.pdf. It is a fictional PO for Harbor Analytics GmbH, number PO-2026-0142, with two line items and a total of 26800.</p>
+<h2>What should the structured record contain?</h2>
+<p>Vendor, PO number, date, each line item with quantity and amount, and the total. The visitor should be able to download that record as JSON.</p>
+<h2>Can I run this from Claude or ChatGPT?</h2>
+<p>Yes, through the Noca MCP Server, using the Builder tools. Give the assistant the sample PDF. Do not paste a workspace URL into this repo.</p>
+<h2>Why is there no extraction script in this repo?</h2>
+<p>A local PDF parser would not show a Noca worker. The published agent is the demo. The PDF is only the input file.</p>
+<h2>How is this different from the document generation demo?</h2>
+<p>Document generation fills a template and writes a PDF. This demo reads a PDF and returns a structured record.</p>
+<p><a href="index.html">Back to the demo</a></p></main>
+</body>
+</html>

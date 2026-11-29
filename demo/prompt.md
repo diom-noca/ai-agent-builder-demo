@@ -1,0 +1,1 @@
+Create a public agent that reads the attached purchase-order PDF. Extract the vendor, PO number, date, line items, and total into a structured record. Show the record and add a Download button for the JSON. No login and no ERP.

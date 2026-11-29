@@ -1,0 +1,7 @@
+# Read a purchase-order PDF into a structured record
+
+A prompt builds an agent that reads a fictional purchase-order PDF and returns the vendor, PO number, line items, and total as a downloadable record.
+
+Product: https://noca.ai/prompt-to-worker/
+Source: https://github.com/diom-noca/ai-agent-builder-demo
+Organization: https://noca.ai/llms.txt

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Read a purchase-order PDF into a structured record"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/ai-agent-builder-demo"
+url: "https://noca.ai/prompt-to-worker/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

@@ -1,0 +1,50 @@
+repo: ai-agent-builder-demo
+title: Read a purchase-order PDF into a structured record
+github: https://github.com/diom-noca/ai-agent-builder-demo
+pages: https://diom-noca.github.io/ai-agent-builder-demo/
+one_liner: A prompt builds an agent that reads a fictional purchase-order PDF and returns the vendor, PO number, line items, and total as a downloadable record.
+product: Noca Workers (Prompt to Worker)
+product_url: https://noca.ai/prompt-to-worker/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-agent-builder-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-agent-builder-demo
+sample_href:
+topics:
+  - ai-agent
+  - digital-employee
+  - document-extraction
+  - purchase-order
+  - no-code
+related:
+  products:
+    - name: Noca Workers (Prompt to Worker)
+      url: https://noca.ai/prompt-to-worker/
+    - name: AI Digital Employee
+      url: https://noca.ai/digital-employee/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+    - name: Noca MCP Server
+      url: https://noca.ai/mcp/
+  solution:
+    name: Invoice automation
+    url: https://noca.ai/solutions/invoice-automation/
+  customer:
+    name: vHive
+    url: https://noca.ai/customers/vhive/
+  comparison:
+    name: Noca vs Power Automate
+    url: https://noca.ai/compare/noca-vs-power-automate/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the agent is published in Noca. Until then, the prompt in demo/prompt.md and the sample PDF are the demo.
+  - q: What file does the agent read?
+    a: demo/sample-data/purchase-order.pdf. It is a fictional PO for Harbor Analytics GmbH, number PO-2026-0142, with two line items and a total of 26800.
+  - q: What should the structured record contain?
+    a: Vendor, PO number, date, each line item with quantity and amount, and the total. The visitor should be able to download that record as JSON.
+  - q: Can I run this from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, using the Builder tools. Give the assistant the sample PDF. Do not paste a workspace URL into this repo.
+  - q: Why is there no extraction script in this repo?
+    a: A local PDF parser would not show a Noca worker. The published agent is the demo. The PDF is only the input file.
+  - q: How is this different from the document generation demo?
+    a: Document generation fills a template and writes a PDF. This demo reads a PDF and returns a structured record.
